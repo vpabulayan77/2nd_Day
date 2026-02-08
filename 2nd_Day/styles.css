@@ -1,0 +1,41 @@
+h1 {
+    color: #333;
+    font-size: 32px;
+    margin-top: 50px;
+    padding: 0 20px;
+}
+filter {
+    margin: 20px;
+}
+usercard {
+    display: block;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+usercard h2 {
+    margin: 0 0 10px 0;
+    color: #292828;
+    font-size: 24px;
+}
+
+usercard p {
+    margin: 8px 0;
+    color: #464646;
+    font-size: 16px;
+}
+
+usercard h5 {
+    margin: 8px 0 0 0;
+    color: #666;
+    font-size: 14px;
+}
+
+#card-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
